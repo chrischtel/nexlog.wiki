@@ -18,10 +18,20 @@ nexlog is a flexible, feature-rich logging library for Zig applications that pro
 
 Add nexlog as a dependency in your `build.zig.zon`:
 
+`zig fetch --save git+https://github.com/chrischtel/nexlog/`
+
 ```zig
-.dependencies = .{
-    .nexlog = .{
-        // Add your dependency configuration here
+
+.{
+    .name = "my-project",
+    .version = "0.1.0",
+    .dependencies = .{
+        .nexlog = .{
+            // 🚧 Nexlog: Actively Developing
+            // Expect rapid feature growth and frequent changes
+            .url = "git+https://github.com/chrischtel/nexlog/",
+            .hash = "...",
+        },
     },
 }
 ```
