@@ -29,12 +29,16 @@ Add nexlog as a dependency in your `build.zig.zon`:
         .nexlog = .{
             // 🚧 Nexlog: Actively Developing
             // Expect rapid feature growth and frequent changes
+            // Should look something like this, if you want to fetch the develop branch, just ad `#develop`behind nexlog (without the trailing */*
             .url = "git+https://github.com/chrischtel/nexlog/",
             .hash = "...",
         },
     },
 }
 ```
+
+> If you want to fetch a specific release of **Nexlog**, use the following url format:
+> `zig fetch --save https://github.com/chrischtel/nexlog/archive/v0.4.0.tar.gz` (choose your corresponding release)
 
 ## Quick Start
 
